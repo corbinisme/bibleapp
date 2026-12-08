@@ -2,3 +2,6 @@
 *.html
 BibleForgeDB-master/
 .env
+loadBible.php
+bible-errors.log
+tests/

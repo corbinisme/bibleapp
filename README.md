@@ -19,6 +19,10 @@ MySQL may use a Unix socket for `localhost` and ignore the port.
 The included `.htaccess` blocks HTTP access on Apache when overrides are enabled;
 other web servers must be configured to deny access to `.env` files.
 DDEV uses its separate connection settings instead.
+If a connection fails, the response shows the MySQL error code without the
+connection details. Error display is currently enabled for troubleshooting;
+disable `display_errors` in `conn.php` after debugging, and keep `log_errors`
+enabled in production.
 Import the English verses, original-language words, and both lexicons into the
 BibleForge database. The same database user must have read access to it and to
 the existing database's `books` table. DDEV expects the new database to be named

@@ -11,7 +11,7 @@ if (getenv('IS_DDEV_PROJECT') === 'true') {
 	$bibleforgeDbName = $config['bibleforge_dbname'];
 }
 
-$bibleConn = mysqli_connect($dbhost, $dbuser, $dbpass, $bibleforgeDbName, $dbport);
+$bibleConn = connectBibleDatabase($dbhost, $dbuser, $dbpass, $bibleforgeDbName, $dbport);
 mysqli_set_charset($bibleConn, 'utf8mb4');
 
 function getBookNames($conn) {

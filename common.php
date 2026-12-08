@@ -2,8 +2,7 @@
 	if(isset($_GET['show'])) {
 		highlight_file( __FILE__ );
 	}
-ini_set ('display_errors', 1);
-error_reporting (E_ALL | E_STRICT); // show errors!!!!
+error_reporting(E_ALL);
 
 // connect to db
 include("conn.php");	  
